@@ -86,3 +86,14 @@ Each script outputs the accuracy score of the trained model on the test set.
 ## 🤝 Contributing
 
 Feel free to fork this repository and submit pull requests for improvements or bug fixes.
+
+
+---
+## Author
+
+**Yeshwanth Goud**
+
+*Data Scientist | Full Stack & ML Enthusiast*
+
+*Created for educational purposes to demonstrate Machine Learning Concepts.*
+
